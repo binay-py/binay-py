@@ -13,8 +13,8 @@
 
 > 💬 Ask me about **Claude Code skills, Chrome Extensions (Manifest V3), Cloudflare Workers, Web Crypto and shipping without a backend**
 
-[My Products](https://binay.codes/projects) | [claude-skills](https://github.com/binay-py/claude-skills) | [KarmaFarm](https://github.com/binay-py/karmafarm) | [sanduk](https://github.com/binay-py/storagesystem) | [PremiumTube](https://github.com/binay-py/youtube-premium)
+[binay.codes](https://binay.codes/) | [About me](https://binay.codes/about/) | [claude-skills](https://github.com/binay-py/claude-skills) | [KarmaFarm](https://github.com/binay-py/karmafarm) | [sanduk](https://github.com/binay-py/storagesystem) | [PremiumTube](https://github.com/binay-py/youtube-premium)
 
 ---
 
-<sub>📍 Bardiya, Nepal · Products at <a href="https://binay.codes/projects">Binay Bhandari</a></sub>
+<sub>📍 Bardiya, Nepal · Web developer · <a href="https://binay.codes/">binay.codes</a> · <a href="https://binay.codes/about/">About Binay Bhandari</a></sub>
