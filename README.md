@@ -8,4 +8,6 @@ Web developer from Nepal. I build tools for Claude Code and the browser.
 - **[KarmaFarm](https://github.com/binay-py/karmafarm)**: a Reddit copilot that writes in your voice
 - **[Sanduk](https://github.com/binay-py/sanduk)**: end-to-end encrypted photo backup
 
+Where I started: **[my first websites](https://github.com/binay-py/early-websites)**, from 2023.
+
 [binay.codes](https://binay.codes/) · [npm](https://www.npmjs.com/package/webcdp) · [LinkedIn](https://www.linkedin.com/in/binay-bhandari-3b96352a0/) · [r/totla](https://www.reddit.com/r/totla/)
